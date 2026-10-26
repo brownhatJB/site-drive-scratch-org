@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Condition_Syntax</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+  CONTAINS(Condition__c, &quot;(&quot;),
+  CONTAINS(Condition__c, &quot;)&quot;),
+  CONTAINS(Condition__c, &quot;&lt;&quot;),
+  CONTAINS(Condition__c, &quot;&gt;&quot;),
+  CONTAINS(Condition__c, &quot;!=&quot;)
+)</errorConditionFormula>
+    <errorDisplayField>Condition__c</errorDisplayField>
+    <errorMessage>Invalid Syntax: Parentheses and comparison operators (&gt;, &lt;, !=) are not supported. Use only &apos;=&apos; with AND/OR.</errorMessage>
+</ValidationRule>

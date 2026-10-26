@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cheque_Creation_Validation</fullName>
+    <active>false</active>
+    <errorConditionFormula>Cheque_Distributed_Amount__c &gt;  Amount__c</errorConditionFormula>
+    <errorMessage>Sum of amount  of the cheques under a receipt cannot be greater than amount in receipt.</errorMessage>
+</ValidationRule>

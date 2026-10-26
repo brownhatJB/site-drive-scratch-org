@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Visible_Object_Condition__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Example: Type__c = Sales or multiple conditions with  Type__c = Sales;Status__c = Active</inlineHelpText>
+    <label>Visible Object Condition</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

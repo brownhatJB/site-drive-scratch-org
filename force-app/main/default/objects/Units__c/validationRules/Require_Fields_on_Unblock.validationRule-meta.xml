@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Fields_on_Unblock</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Status__c, &quot;Available&quot;),
+    OR(
+        ISBLANK(Unblock_Reason__c),
+        ISBLANK(TEXT(Sharing_Type__c)),
+        AND(
+            ISBLANK(Unit_Released_For_User__c),
+            ISBLANK(Unit_Released_For_Group__c)
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>Release Reason and Sharing Type are required. Please fill in either Unit Released For User or Unit Released For Group, or both.</errorMessage>
+</ValidationRule>

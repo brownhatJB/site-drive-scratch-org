@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Item__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Unique identifier for Payment Item Master associated  with Receivable item</description>
+    <label>Item</label>
+    <referenceTo>Payment_Item_Master__c</referenceTo>
+    <relationshipLabel>Receivable Items</relationshipLabel>
+    <relationshipName>Receivable_Items</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

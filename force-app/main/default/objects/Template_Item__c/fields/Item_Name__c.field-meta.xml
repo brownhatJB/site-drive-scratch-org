@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Item_Name__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Unique Identifier for Payment Item Master object associated with Template Item.</description>
+    <label>Item Name</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>Select payment item of type receivable item.</errorMessage>
+        <filterItems>
+            <field>Payment_Item_Master__c.Type__c</field>
+            <operation>equals</operation>
+            <value>Receivable Item</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Payment_Item_Master__c</referenceTo>
+    <relationshipLabel>Template Items</relationshipLabel>
+    <relationshipName>Template_Items</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

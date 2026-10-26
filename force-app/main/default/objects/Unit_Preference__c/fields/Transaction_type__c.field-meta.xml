@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Transaction_type__c</fullName>
+    <label>Transaction type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Sales</fullName>
+                <default>true</default>
+                <label>Sales</label>
+            </value>
+            <value>
+                <fullName>Leasing</fullName>
+                <default>false</default>
+                <label>Leasing</label>
+            </value>
+            <value>
+                <fullName>Commercial Leasing</fullName>
+                <default>false</default>
+                <label>Commercial Leasing</label>
+            </value>
+            <value>
+                <fullName>Retail Specialty Leasing</fullName>
+                <default>false</default>
+                <label>Retail Specialty Leasing</label>
+            </value>
+            <value>
+                <fullName>Retail Additional Unit</fullName>
+                <default>false</default>
+                <label>Retail Additional Unit</label>
+            </value>
+            <value>
+                <fullName>Retail Leasing</fullName>
+                <default>false</default>
+                <label>Retail Leasing</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

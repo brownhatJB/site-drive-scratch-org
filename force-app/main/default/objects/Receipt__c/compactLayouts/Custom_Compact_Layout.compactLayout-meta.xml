@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Custom_Compact_Layout</fullName>
+    <fields>Name</fields>
+    <fields>Amount__c</fields>
+    <fields>Pending_for_Distribution__c</fields>
+    <fields>Distributed_Amount_Formula__c</fields>
+    <fields>Status_Reason__c</fields>
+    <fields>Distribution_Completed__c</fields>
+    <label>Custom Compact Layout</label>
+</CompactLayout>

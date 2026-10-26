@@ -1,0 +1,181 @@
+<template>
+
+    <lightning-card icon-name="standard:template">
+
+        <h2 slot="title" class="slds-text-heading_large">
+        <strong>Payment Plan Template Items</strong>
+        </h2>
+
+        <div class="slds-p-around_medium">
+
+            <lightning-layout multiple-rows>
+
+                <!-- Receivable Item -->
+                <lightning-layout-item size="4" padding="around-small">
+
+                    <lightning-combobox
+                        label="Receivable Item *"
+                        placeholder="Select Receivable Item"
+                        value={selectedReceivable}
+                        options={receivableOptions}
+                        onchange={handleReceivableChange}>
+                    </lightning-combobox>
+
+                </lightning-layout-item>
+
+                <!-- Payment Plan Item -->
+                <lightning-layout-item size="4" padding="around-small">
+
+                    <lightning-combobox
+                        label="Payment Plan Item *"
+                        placeholder="Select Payment Plan Item"
+                        value={selectedPaymentItem}
+                        options={paymentPlanOptions}
+                        onchange={handlePaymentItemChange}>
+                    </lightning-combobox>
+
+                </lightning-layout-item>
+
+                <!-- Percentage -->
+                <lightning-layout-item size="2" padding="around-small">
+
+                    <lightning-input
+                        type="number"
+                        label="Percentage *"
+                        value={percentage}
+                        min="0"
+                        max="100"
+                        onchange={handlePercentage}>
+                    </lightning-input>
+
+                </lightning-layout-item>
+
+                  <lightning-layout-item size="2" padding="around-small">
+
+                    <lightning-input
+                        type="number"
+                        label="Order *"
+                        value={order}
+                        min="1"
+                        onchange={handleOrder}>
+                    </lightning-input>
+
+                </lightning-layout-item>
+
+                 <lightning-layout-item size="4" padding="around-small">
+
+                        <lightning-combobox
+                            label="Payment Based On *"
+                            value={paymentBasedOn}
+                            options={paymentBasedOnOptions}
+                            onchange={handlePaymentBasedOn}>
+                        </lightning-combobox>
+
+                    </lightning-layout-item>
+
+                    <!-- Due Days -->
+                    <template lwc:if={showDays}>
+
+                        <lightning-layout-item size="2" padding="around-small">
+
+                            <lightning-input
+                                type="number"
+                                label="Due Days *"
+                                value={days}
+                                onchange={handleDays}>
+                            </lightning-input>
+
+                        </lightning-layout-item>
+
+                    </template>
+
+                    <!-- Due Date -->
+                    <template lwc:if={showDueDate}>
+
+                        <lightning-layout-item size="3" padding="around-small">
+
+                            <lightning-input
+                                type="date"
+                                label="Tentative Due Date *"
+                                value={tentativeDueDate}
+                                onchange={handleTentativeDueDate}>
+                            </lightning-input>
+
+                        </lightning-layout-item>
+
+                    </template>
+
+                    <!-- Milestone -->
+                    <template lwc:if={showMilestone}>
+
+                        <lightning-layout-item size="4" padding="around-small">
+
+                            <lightning-combobox
+                                label="Milestone *"
+                                value={selectedMilestone}
+                                options={milestoneOptions}
+                                onchange={handleMilestone}>
+                            </lightning-combobox>
+
+                        </lightning-layout-item>
+
+                    </template>
+
+                    <!-- Buttons Row -->
+                    <lightning-layout-item
+                    size="3"
+                    padding="around-small">
+
+                    <div class="slds-m-top_large">
+
+                        <lightning-button
+                            variant="brand"
+                            label={buttonLabel}
+                            onclick={handleSave}
+                            disabled={isSaving}>
+                        </lightning-button>
+
+                     
+
+                          <lightning-button
+                                class="slds-m-left_large"
+                                variant="neutral"
+                                label="Clear"
+                                onclick={clearForm}>
+                            </lightning-button>
+
+               
+                    </div>
+
+                </lightning-layout-item>
+
+                    </lightning-layout>
+
+                            <!-- Remaining -->
+                             <template if:true={showRemainingPercentage}>
+                            <div class="slds-m-top_medium slds-text-title_bold">
+
+                                Remaining Percentage :
+                                <span class="slds-text-color_success">
+                                    {remainingPercentage}%
+                                </span>
+                            </div>
+                            </template>
+                            <br/>
+
+                            <!-- Existing Items -->
+                            <lightning-datatable
+                                key-field="Id"
+                                data={templateItems}
+                                columns={columns}
+                                draft-values={draftValues}
+                                hide-checkbox-column
+                                onsave={handleInlineSave}
+                                onrowaction={handleRowAction}>
+                            </lightning-datatable>
+
+                        </div>
+
+    </lightning-card>
+
+</template>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Show_Search_Unit_Button__c</fullName>
+    <formula>OR(
+    AND(
+        ISPICKVAL(Activity_Type__c, &quot;Update&quot;),
+        NOT(ISBLANK(TEXT(Update_Field__c))),
+        NOT(ISBLANK(TEXT(Update_Type__c))),
+        NOT(ISBLANK(Update_Value__c))
+    ),
+    AND(
+        ISPICKVAL(Activity_Type__c, &quot;Block&quot;),
+        NOT(ISBLANK(Blocked_Reason__c))
+    ),
+    AND(
+        ISPICKVAL(Activity_Type__c, &quot;Unblock&quot;),
+        NOT(ISBLANK(Unblock_Reason__c))
+    )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Show Search Unit Button</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

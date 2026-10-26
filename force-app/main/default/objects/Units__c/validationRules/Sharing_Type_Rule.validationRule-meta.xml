@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sharing_Type_Rule</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(TEXT(Sharing_Type__c))),
+    NOT(ISPICKVAL(Sharing_Type__c, &quot;Global&quot;)),
+    ISBLANK(Unit_Released_For_User__c),
+    ISBLANK(Unit_Released_For_Group__c)
+)</errorConditionFormula>
+    <errorMessage>Please select either Unit Released For User or Unit Released For Group when Sharing Type is selected.</errorMessage>
+</ValidationRule>

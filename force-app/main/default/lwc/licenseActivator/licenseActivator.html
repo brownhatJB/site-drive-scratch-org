@@ -1,0 +1,39 @@
+<!--
+  @module            : Real_Estate_Module
+  @description       : 
+  @namespace         : 
+  @author            : SREERAM.R
+  @group             : 
+  @last modified on  : 01-22-2026
+  @last modified by  : SREERAM.R
+-->
+<template>
+    <lightning-card title="License Activation" icon-name="utility:key">
+        <div class="slds-p-around_medium">
+
+            <lightning-textarea
+                label="Activation Key"
+                value={activationKey}
+                onchange={handleChange}
+                placeholder="Paste activation key here"
+                required>
+            </lightning-textarea>
+
+            <div class="slds-m-top_medium">
+                <lightning-button
+                    label="Activate License"
+                    variant="brand"
+                    onclick={activateLicense}
+                    disabled={isLoading}>
+                </lightning-button>
+            </div>
+
+            <template if:true={message}>
+                <div class={messageClass} style="margin-top: 1rem;">
+                    {message}
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

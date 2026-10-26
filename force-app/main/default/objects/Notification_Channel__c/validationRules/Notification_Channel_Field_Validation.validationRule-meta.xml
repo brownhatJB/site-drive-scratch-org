@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Notification_Channel_Field_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+
+        ISPICKVAL(Channel__c, &quot;Email Alert&quot;),
+    NOT(
+        OR(
+            NOT(ISBLANK(Email_Template__c)),
+            AND(
+                NOT(ISBLANK(Email_Subject__c)),
+                NOT(ISBLANK(Email_Body__c))
+            )
+        )
+    )
+)
+||
+AND(
+    ISPICKVAL(Channel__c, &quot;Salesforce Notification&quot;),
+    OR(
+        ISBLANK(Notification_Title__c),
+        ISBLANK(Notification_Body__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>For Email Alert, provide either an Email Template or both Email Subject and Email Body. For Salesforce Notification, provide both Notification Title and Notification Body.</errorMessage>
+</ValidationRule>

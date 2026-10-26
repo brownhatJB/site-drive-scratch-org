@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Updated__c</fullName>
+    <label>Updated</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>All</fullName>
+                <default>false</default>
+                <label>All</label>
+            </value>
+            <value>
+                <fullName>Unit Price</fullName>
+                <default>false</default>
+                <label>Unit Price</label>
+            </value>
+            <value>
+                <fullName>Total Area</fullName>
+                <default>false</default>
+                <label>Total Area</label>
+            </value>
+            <value>
+                <fullName>Status</fullName>
+                <default>false</default>
+                <label>Status</label>
+            </value>
+            <value>
+                <fullName>Ownership</fullName>
+                <default>false</default>
+                <label>Ownership</label>
+            </value>
+            <value>
+                <fullName>Unit Price &amp; Total Area</fullName>
+                <default>false</default>
+                <label>Unit Price &amp; Total Area</label>
+            </value>
+            <value>
+                <fullName>Unit Price &amp; Status</fullName>
+                <default>false</default>
+                <label>Unit Price &amp; Status</label>
+            </value>
+            <value>
+                <fullName>Total Area &amp; Status</fullName>
+                <default>false</default>
+                <label>Total Area &amp; Status</label>
+            </value>
+            <value>
+                <fullName>Total Area &amp; Ownership</fullName>
+                <default>false</default>
+                <label>Total Area &amp; Ownership</label>
+            </value>
+            <value>
+                <fullName>Status &amp; Ownership</fullName>
+                <default>false</default>
+                <label>Status &amp; Ownership</label>
+            </value>
+            <value>
+                <fullName>Unit Price &amp; Ownership</fullName>
+                <default>false</default>
+                <label>Unit Price &amp; Ownership</label>
+            </value>
+            <value>
+                <fullName>Unit Price, Total Area &amp; Ownership</fullName>
+                <default>false</default>
+                <label>Unit Price, Total Area &amp; Ownership</label>
+            </value>
+            <value>
+                <fullName>Unit Price, Status &amp; Ownership</fullName>
+                <default>false</default>
+                <label>Unit Price, Status &amp; Ownership</label>
+            </value>
+            <value>
+                <fullName>Total Area, Status &amp; Ownership</fullName>
+                <default>false</default>
+                <label>Total Area, Status &amp; Ownership</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

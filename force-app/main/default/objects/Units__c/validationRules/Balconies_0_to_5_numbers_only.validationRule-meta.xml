@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Balconies_0_to_5_numbers_only</fullName>
+    <active>true</active>
+    <description>Under Balconies field, user should be only able to enter values between 0 and 5</description>
+    <errorConditionFormula>Balconies__c   &lt;  0   ||   Balconies__c    &gt;  5</errorConditionFormula>
+    <errorDisplayField>Balconies__c</errorDisplayField>
+    <errorMessage>Please enter a value between 0 to 5</errorMessage>
+</ValidationRule>

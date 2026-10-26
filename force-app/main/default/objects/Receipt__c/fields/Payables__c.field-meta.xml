@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payables__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Unique Identifier of payables associated with receipt</description>
+    <label>Payables</label>
+    <lookupFilter>
+        <active>true</active>
+        <booleanFilter>1 AND 2 AND 3</booleanFilter>
+        <errorMessage>Payable field available for payable adjustment should be true.</errorMessage>
+        <filterItems>
+            <field>Payables__c.Available_for_payable_adjustement__c</field>
+            <operation>equals</operation>
+            <value>Yes</value>
+        </filterItems>
+        <filterItems>
+            <field>$Source.Mode__c</field>
+            <operation>equals</operation>
+            <value>Payable Adjustment</value>
+        </filterItems>
+        <filterItems>
+            <field>Payables__c.Status__c</field>
+            <operation>notEqual</operation>
+            <value>Received</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Payables__c</referenceTo>
+    <relationshipLabel>Receipts</relationshipLabel>
+    <relationshipName>Receipts</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

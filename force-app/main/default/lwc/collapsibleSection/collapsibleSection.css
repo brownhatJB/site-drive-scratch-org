@@ -1,0 +1,17 @@
+.collapsible-section {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin: 10px;
+  padding: 10px;
+}
+
+.toggle-button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.content-hidden {
+  display: none;
+}

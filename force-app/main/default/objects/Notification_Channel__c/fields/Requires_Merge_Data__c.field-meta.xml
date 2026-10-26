@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Requires_Merge_Data__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Select this option when the notification requires merge fields from the related record.</inlineHelpText>
+    <label>Requires Merge Data</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

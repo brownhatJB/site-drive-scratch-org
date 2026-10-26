@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>Name__c</columns>
+    <columns>Type__c</columns>
+    <columns>Payment_Type__c</columns>
+    <columns>Validation_Order__c</columns>
+    <columns>Display_Order__c</columns>
+    <columns>Is_Amount_inclusive_of_Tax__c</columns>
+    <columns>Amount_Field__c</columns>
+    <columns>Amount_Percentage__c</columns>
+    <columns>Object_Name__c</columns>
+    <columns>Added_To_Total_Deal_Value__c</columns>
+    <columns>Category__c</columns>
+    <columns>Enable_for_auto_Invoicing__c</columns>
+    <columns>Main_item__c</columns>
+    <columns>Status__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Records</label>
+</ListView>

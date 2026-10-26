@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Item_Master__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Payment Item Master</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>Select payment item master of type payment plan item.</errorMessage>
+        <filterItems>
+            <field>Payment_Item_Master__c.Type__c</field>
+            <operation>equals</operation>
+            <value>Payment Plan Item</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Payment_Item_Master__c</referenceTo>
+    <relationshipLabel>Template Items (Payment Item Master)</relationshipLabel>
+    <relationshipName>Template_Items1</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

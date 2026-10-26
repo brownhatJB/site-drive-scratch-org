@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>PAU_ID__c</columns>
+    <columns>NAME</columns>
+    <columns>Comments__c</columns>
+    <columns>Activity_Type__c</columns>
+    <columns>Units_For__c</columns>
+    <columns>Status__c</columns>
+    <columns>Update_Field__c</columns>
+    <columns>Update_Factor__c</columns>
+    <columns>Update_Type__c</columns>
+    <columns>Update_Value__c</columns>
+    <columns>CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Records</label>
+</ListView>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Floor_number_greater_than_total_floors</fullName>
+    <active>true</active>
+    <description>A error message to be shown when floor no. field is a a value greater than total no. of floors in the related property.</description>
+    <errorConditionFormula>Floor__c  &gt;  Properties__r.No_of_Floors__c</errorConditionFormula>
+    <errorDisplayField>Floor__c</errorDisplayField>
+    <errorMessage>Related property does not have this floor. Please enter a valid number.</errorMessage>
+</ValidationRule>

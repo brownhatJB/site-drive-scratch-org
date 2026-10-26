@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Handover_Date_Rule</fullName>
+    <active>true</active>
+    <description>Handover date should be after Inspection Completed On Date</description>
+    <errorConditionFormula>Inspection_Completed_on__c &gt; Handover_on__c</errorConditionFormula>
+    <errorDisplayField>Handover_on__c</errorDisplayField>
+    <errorMessage>Please enter a date after Inspection Completed On Date</errorMessage>
+</ValidationRule>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Document ID related to Inventory import</description>
+    <label>Document</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>Document type should be Inventory Import Attachment.</errorMessage>
+        <filterItems>
+            <field>Document__c.Document_Type__c</field>
+            <operation>equals</operation>
+            <value>Inventory Import Attachment</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Document__c</referenceTo>
+    <relationshipLabel>Inventory Imports</relationshipLabel>
+    <relationshipName>Inventory_Imports</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

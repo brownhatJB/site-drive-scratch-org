@@ -1,0 +1,37 @@
+<template>
+    <lightning-card title="PAU Unit Search">
+        <!-- Action Button Slot -->
+     
+        <lightning-button 
+            disabled={isPAUJobPending}
+            slot="actions" 
+            variant="brand" 
+            label="Create PAU Units" 
+            onclick={handleInvokeBatchJob}>
+        </lightning-button>
+
+        <!-- Filter Section -->
+        <template if:true={allUnits}>
+            <c-collapsible-section icon-name="utility:chevrondown">
+                <div class="slds-m-top_small">
+                    <c-pau-filter onsearch={searchfilter}></c-pau-filter>
+                </div>
+            </c-collapsible-section>
+        </template>
+
+        <!-- Datatable Container -->
+        <div class="slds-var-p-around_small" style="height: 400px;">
+            <c-custom-data-types 
+                key-field="Id" 
+                data={data} 
+                columns={col}
+                enable-infinite-loading 
+                show-row-number-column 
+                load-more-offset="20"
+                onloadmore={handleLoadMore}
+                onrowselection={handleRowSelection}
+                selected-rows={selectedRecordIds}>
+            </c-custom-data-types>
+        </div>
+    </lightning-card>
+</template>

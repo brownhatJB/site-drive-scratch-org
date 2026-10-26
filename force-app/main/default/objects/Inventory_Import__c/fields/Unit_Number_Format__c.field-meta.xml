@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unit_Number_Format__c</fullName>
+    <description>Unit number format selection.</description>
+    <label>Unit Number Format</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Property + unit number</fullName>
+                <default>false</default>
+                <label>Property + unit number</label>
+            </value>
+            <value>
+                <fullName>Property + unit number + floor</fullName>
+                <default>false</default>
+                <label>Property + unit number + floor</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

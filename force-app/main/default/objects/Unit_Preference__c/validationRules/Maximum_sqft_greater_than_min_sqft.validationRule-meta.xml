@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Maximum_sqft_greater_than_min_sqft</fullName>
+    <active>true</active>
+    <description>User should be only able to enter an area  greater than min sq. ft</description>
+    <errorConditionFormula>Maximum_sqft__c  &lt;=  Minimum_sqft__c</errorConditionFormula>
+    <errorDisplayField>Maximum_sqft__c</errorDisplayField>
+    <errorMessage>Please enter a value greater than min.sq.ft</errorMessage>
+</ValidationRule>

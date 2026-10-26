@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Maximum_price_greater_than_min_price</fullName>
+    <active>false</active>
+    <description>User should be able to enter a price greater than min price</description>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Maximum_price__c)),
+    NOT(ISBLANK(Minimum_price__c)),
+    Maximum_price__c &lt;= Minimum_price__c
+)</errorConditionFormula>
+    <errorDisplayField>Maximum_price__c</errorDisplayField>
+    <errorMessage>Please enter a price greater than minimum price.</errorMessage>
+</ValidationRule>

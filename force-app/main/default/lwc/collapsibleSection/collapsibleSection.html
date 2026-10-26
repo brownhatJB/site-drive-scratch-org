@@ -1,0 +1,29 @@
+<!--
+  @module            : Real_Estate_Module
+  @description       : LWC component which functions as an collapsible section
+  @namespace         : 
+  @author            : SREERAM.R
+  @group             : Search Page
+  @last modified on  : 05-30-2024
+  @last modified by  : SREERAM.R
+-->
+<template>
+  <div class="collapsible-section">
+    <button
+      class="toggle-button slds-button slds-button_icon slds-var-m-left_x-small"
+      title="Filter"
+      onclick={toggleSection}
+    >
+      <label
+        class="slds-grid slds-grid_align-end slds-grid_vertical-align-center"
+      >
+        <span class="slds-text-heading_large slds-var-m-right_small"
+          >Apply Filters</span
+        >
+      </label>
+    </button>
+    <div class={contentClass}>
+      <slot></slot>
+    </div>
+  </div>
+</template>

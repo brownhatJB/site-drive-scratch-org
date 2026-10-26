@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Corporate__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Current Holding Corporate Customer of the associated Unit</description>
+    <label>Customer(Corporate)</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Units (Customer(Corporate))</relationshipLabel>
+    <relationshipName>Units1</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Properties__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Unique Identifier for Properties associated with Milestone</description>
+    <label>Properties</label>
+    <lookupFilter>
+        <active>false</active>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Properties__c</referenceTo>
+    <relationshipLabel>Milestones</relationshipLabel>
+    <relationshipName>Milestones</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

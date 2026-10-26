@@ -1,0 +1,193 @@
+<template>
+    <lightning-layout horizontal-align={horizontalAlign}>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-combobox
+                label="Property"
+                options={picklistValues4}
+                value={property}
+                onchange={Propertyonchange}>
+            </lightning-combobox>
+
+        </lightning-layout-item>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-combobox
+                label="Unit Type"
+                options={picklistValues1}
+                value={type}
+                onchange={Typeonchange}>
+            </lightning-combobox>
+
+        </lightning-layout-item>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-input
+                placeholder="Max Price"
+                type="Integer"
+                onchange={Pricemaxonchange}
+                value={maxiprice}>
+            </lightning-input>
+
+        </lightning-layout-item>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-input
+                placeholder="Min Price"
+                type="Integer"
+                onchange={Priceminonchange}
+                value={miniprice}>
+            </lightning-input>
+
+        </lightning-layout-item>
+
+    </lightning-layout>
+
+    <lightning-layout horizontal-align={horizontalAlign}>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-combobox
+                label="Unit View"
+                options={picklistValues2}
+                value={view}
+                onchange={Viewonchange}>
+            </lightning-combobox>
+
+        </lightning-layout-item>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-combobox
+                label="Furnish Status"
+                options={picklistValues3}
+                value={furnished}
+                onchange={Furnishstatusonchange}>
+            </lightning-combobox>
+
+        </lightning-layout-item>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-input
+                placeholder="Max Area"
+                type="Integer"
+                onchange={Areamaxonchange}
+                value={maxiarea}>
+            </lightning-input>
+
+        </lightning-layout-item>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-input
+                placeholder="Min Area"
+                type="Integer"
+                onchange={Areaminonchange}
+                value={miniarea}>
+            </lightning-input>
+
+        </lightning-layout-item>
+
+    </lightning-layout>
+
+    <lightning-layout horizontal-align={horizontalAlign}>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-input
+                placeholder="Number Of Bedrooms"
+                type="Integer"
+                onchange={Bedroomsonchange}
+                value={NumberOfBedrooms}>
+            </lightning-input>
+
+        </lightning-layout-item>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-input
+                placeholder="Unit Name"
+                type="Text"
+                onchange={Unitnameonchange}
+                value={UnitName}>
+            </lightning-input>
+
+        </lightning-layout-item>
+
+        <lightning-layout-item
+            size="3"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_small">
+
+            <lightning-input
+                placeholder="Floor No"
+                type="Integer"
+                onchange={Floornoonchange}
+                value={FloorNumber}>
+            </lightning-input>
+
+        </lightning-layout-item>
+
+        <lightning-layout-item
+            size="1"
+            flexibility="auto"
+            class="slds-align-middle slds-var-p-left_medium slds-var-p-top_medium">
+
+            <lightning-button
+                label="Search"
+                onclick={search}
+                variant="brand">
+            </lightning-button>
+
+        </lightning-layout-item>
+
+        <lightning-layout-item
+            size="1"
+            flexibility="auto"
+            class="slds-var-m-top_medium">
+
+            <lightning-button
+                label="Clear"
+                onclick={clear}
+                variant="brand">
+            </lightning-button>
+
+        </lightning-layout-item>
+
+    </lightning-layout>
+</template>

@@ -1,0 +1,162 @@
+<template>
+    <lightning-quick-action-panel header="Clone Payment Plan Template" modal-size="large">
+        <div class="slds-p-around_medium">
+            <lightning-layout multiple-rows>
+                <lightning-layout-item size="12" medium-device-size="6" padding="around-small">
+                    <lightning-input
+                        label="Name"
+                        value={template.name}
+                        data-field="name"
+                        onchange={handleParentChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" medium-device-size="6" padding="around-small">
+                    <lightning-record-picker
+                        label="Project"
+                        object-api-name="pflexmet__Project__c"
+                        value={template.projectId}
+                        data-field="projectId"
+                        onchange={handleLookupChange}>
+                    </lightning-record-picker>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" medium-device-size="6" padding="around-small">
+                    <lightning-record-picker
+                        label="Property"
+                        object-api-name="pflexmet__Properties__c"
+                        value={template.propertyId}
+                        data-field="propertyId"
+                        onchange={handleLookupChange}>
+                    </lightning-record-picker>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" medium-device-size="6" padding="around-small">
+                    <lightning-input
+                        type="date"
+                        label="Valid From"
+                        value={template.validFrom}
+                        data-field="validFrom"
+                        onchange={handleParentChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" medium-device-size="6" padding="around-small">
+                    <lightning-input
+                        type="date"
+                        label="Valid To"
+                        value={template.validTo}
+                        data-field="validTo"
+                        onchange={handleParentChange}>
+                    </lightning-input>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" medium-device-size="6" padding="around-small">
+                    <lightning-combobox
+                        label="Template Type"
+                        value={template.templateType}
+                        options={templateTypeOptions}
+                        data-field="templateType"
+                        onchange={handleParentChange}>
+                    </lightning-combobox>
+                </lightning-layout-item>
+
+                <lightning-layout-item size="12" medium-device-size="6" padding="around-small">
+                    <lightning-combobox
+                        label="Status"
+                        value='Inactive'
+                        options={statusOptions}
+                        data-field="status"
+                        onchange={handleParentChange}
+                        disabled="true">
+                    </lightning-combobox>
+                </lightning-layout-item>
+            </lightning-layout>
+
+            <lightning-card variant="Narrow">
+                <div class="template-items-section">
+                    <div class="section-header">
+                        <h3 class="slds-text-heading_small">Template Items</h3>
+                        <span class="item-count">{templateItemCount} Items</span>
+                    </div>
+
+                    <template if:true={hasTemplateItems}>
+                        <div class="table-wrapper slds-scrollable_x">
+                            <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_fixed-layout custom-table">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 70px;">Order</th>
+                                        <th>Item Name</th>
+                                        <th>Type</th>
+                                        <th>Payment Item Master</th>
+                                        <th style="width: 110px;">Percentage</th>
+                                        <th style="width: 180px;">Payment Based On</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <template for:each={template.templateItems} for:item="item">
+                                        <tr key={item.id}>
+                                            <td>
+                                                <template if:true={item.order}>
+                                                    <span class="order-pill">{item.order}</span>
+                                                </template>
+                                            </td>
+
+                                            <td class="text-bold">{item.itemName}</td>
+
+                                            <td>{item.type}</td>
+
+                                            <td>{item.paymentItemMasterName}</td>
+
+                                            <td>
+                                                <span class="percentage">{item.percentage}%</span>
+                                            </td>
+
+                                            <td>
+                                                <span class="payment-badge">{item.paymentBasedOn}</span>
+                                            </td>
+                                        </tr>
+                                    </template>
+                                </tbody>
+                            </table>
+                        </div>
+                    </template>
+
+                    <template if:false={hasTemplateItems}>
+                        <div class="empty-state">
+                            No Template Items Available
+                        </div>
+                    </template>
+                </div>
+            </lightning-card>
+        </div>
+
+        <div slot="footer">
+            <lightning-button
+                label="Cancel"
+                onclick={handleCancel}>
+            </lightning-button>
+
+            <template if:false={showSpinner}>
+                <lightning-button
+                    variant="brand"
+                    label="Clone"
+                    class="slds-m-left_small"
+                    onclick={handleClone}>
+                </lightning-button>
+            </template>
+
+            <template if:true={showSpinner}>
+                <lightning-button
+                    variant="brand"
+                    label="Clone"
+                    class="slds-m-left_small"
+                    onclick={handleClone}
+                    disabled>
+                </lightning-button>
+                <lightning-spinner alternative-text="Loading" size="medium" class="spinner"></lightning-spinner>
+            </template>
+        </div>
+    </lightning-quick-action-panel>
+</template>
