@@ -23,7 +23,7 @@ public with sharing class UnitCodeFormatHelper implements TriggerAction.AfterUpd
             }
         }
 
-        List<Units__c> units = [ SELECT Id, Name, Unit_Code__c, Properties__c, Project_Name__c, PropertyName__c FROM Units__c WHERE Properties__c IN :propertiesToUpdate ];
+        List<Units__c> units = [ SELECT Id, Name, Unit_Code__c, Properties__c, PropertyName__c FROM Units__c WHERE Properties__c IN :propertiesToUpdate ];
         
         Map<Id, Properties__c> propMap = new Map<Id, Properties__c>(propertiesToUpdate);
         
@@ -33,14 +33,14 @@ public with sharing class UnitCodeFormatHelper implements TriggerAction.AfterUpd
             Units__c updatedUnit = new Units__c(Id = unit.Id);
 
             String propName = unit.PropertyName__c;
-            String projName = unit.Project_Name__c;
+            //String projName = unit.Project_Name__c;
 
             String unitNumber = unit.Name;
 
             if(unitProp.Unit_Code_Format__c == 'PropertyName-{UnitNumber}') {
                 updatedUnit.Unit_Code__c = propName + '-' + unitNumber;
             } else {
-                updatedUnit.Unit_Code__c =projName + '-' + propName + '-' + unitNumber;
+                updatedUnit.Unit_Code__c =  propName + '-' + unitNumber;
             }
 
             unitsToUpdate.add(updatedUnit);
