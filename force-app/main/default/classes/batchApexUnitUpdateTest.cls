@@ -120,7 +120,7 @@ public class batchApexUnitUpdateTest {
             units.add(new Units__c(
                 Name                    = 'Unit ' + i,
                 Status__c               = 'Sold',
-                Country__c              = country.Id,
+                //Country__c              = country.Id,
                 Project__c              = project.Id,
                 Properties__c           = property.Id,
                 Batch_Handover_Flag__c  = false,
