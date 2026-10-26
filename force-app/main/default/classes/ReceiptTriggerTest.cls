@@ -63,7 +63,7 @@ public with sharing class ReceiptTriggerTest {
         Units__c unit = new Units__c(
             Name = 'Unit 1',
             Status__c = 'Sold',
-            Country__c = country.Id,
+            //Country__c = country.Id,
             Project__c = project.Id,
             Properties__c = properties.Id,
             Batch_Handover_Flag__c = false,
