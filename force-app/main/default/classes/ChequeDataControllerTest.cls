@@ -198,7 +198,7 @@ public class ChequeDataControllerTest {
 
 
     Payment_Item_Master__c PIM = new Payment_Item_Master__c(
-            Name__c = 'Apartment Price' ,
+            //Name__c = 'Apartment Price' ,
             Type__c ='Receivable Item'
         );
         insert PIM;
@@ -380,7 +380,7 @@ public class ChequeDataControllerTest {
       );
       insert unit;
       Payment_Item_Master__c PIM = new Payment_Item_Master__c(
-        Name__c = 'Apartment Price' ,
+        // Name__c = 'Apartment Price' ,
         Type__c ='Receivable Item'
       );
       insert PIM;
