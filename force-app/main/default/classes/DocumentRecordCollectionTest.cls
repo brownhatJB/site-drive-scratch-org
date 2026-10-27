@@ -31,13 +31,9 @@ public class DocumentRecordCollectionTest {
     );
     insert testContact;
 
-
-      
-
-
     // Ensure the Inventory_Import__c object has necessary required fields and only set writable fields
     Inventory_Import__c testInventoryImport = new Inventory_Import__c(
-      Name__c = 'TestInvent'
+      Document_uploaded__c = false
     );
     insert testInventoryImport;
 
